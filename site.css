@@ -228,14 +228,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .calc-out .fine { color: #EFE5D4; font-size: 14.5px; margin-top: 12px; }
 
 /* FAQ */
-.faq { display: grid; gap: 12px; max-width: 860px; }
-.faq details { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 0 22px; }
-.faq summary { cursor: pointer; list-style: none; padding: 18px 0; font: 700 18px/1.5 var(--fh); display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 56px; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; font: 400 28px/1 var(--fb); color: var(--mud); flex: none; }
-.faq details[open] summary::after { content: "−"; }
-.faq details p { padding-bottom: 18px; color: var(--muted); }
-.faq details p a { color: var(--mud-d); text-decoration: underline; }
 
 /* CTA band */
 .cta-band { background: var(--cedar); color: var(--cream); text-align: center; padding: clamp(52px, 7vw, 92px) 0; position: relative; overflow: hidden; }
@@ -384,4 +376,3 @@ html:not(.js) .panel + .panel { margin-top: 36px; }
 .shot img { width: min(100%, 390px); height: auto; border-radius: 26px; border: 1px solid var(--line); box-shadow: 0 18px 40px -22px #2A262266; background: var(--c2); }
 .shot figcaption { max-width: 390px; font-size: 15.5px; line-height: 1.8; color: var(--muted); }
 .shot figcaption b { color: var(--ink); font-family: var(--fh); }
-.about-sec .link-arrow { color: var(--sand); }
